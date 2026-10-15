@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "Body Axis: Move Better",
+    "name": "Body Axis",
     "slug": "body-axis",
-    "version": "1.0.4",
+    "version": "1.0.6",
     "orientation": "portrait",
     "icon": "./assets/images/app/logo.png",
     "scheme": "bodyaxis",
