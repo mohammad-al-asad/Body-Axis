@@ -35,6 +35,8 @@ async def lifespan(app: FastAPI):
     # Seed initial notifications if collection is empty
     if await db.notifications.count_documents({}) == 0:
         from datetime import datetime, timezone, timedelta
+import utils.transport
+import utils.session
         now = datetime.now(timezone.utc)
         await db.notifications.insert_many([
             {
